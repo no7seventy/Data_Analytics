@@ -79,11 +79,3 @@ SELECT
     COUNT(*) - COUNT(MiddleName) AS NullMiddleName,
     COUNT(*) - COUNT(Suffix) AS NullSuffix
 FROM Person.Person;
-
-UPDATE Person.Person
-SET MiddleName = ''
-WHERE MiddleName IS NULL;
-
-UPDATE Person.Person
-SET Suffix = ''
-WHERE Suffix IS NULL;
